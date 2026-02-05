@@ -1,4 +1,4 @@
-contract Escrow {
+contract Escrow 
     address public buyer;
     address public seller;
     uint public amount;
